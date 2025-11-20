@@ -1,0 +1,51 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Electric Vehicle Powertrain Simulation",
+      "period": "Aug 2024 - Dec 2024",
+      "description": "Designed and simulated a complete powertrain system for a Formula Student electric vehicle. Optimized battery pack configuration and motor controller parameters using MATLAB/Simulink, achieving a 15% increase in estimated range.",
+      "tags": ["MATLAB", "Simulink", "EV", "Powertrain"],
+      "images": [] 
+    },
+    {
+      "id": 2,
+      "title": "Bidirectional DC-DC Converter with ESP32",
+      "period": "Jan 2025 - Present",
+      "description": "Developing a high-efficiency bidirectional DC-DC converter using ESP32 for microgrid applications. Implemented digital control loops (PID) and designed the PCB layout using KiCAD.",
+      "tags": ["ESP32", "KiCAD", "Power Electronics", "C++"],
+      "images": []
+    },
+    {
+      "id": 3,
+      "title": "Three-Phase Inverter Control (SVPWM)",
+      "period": "June 2024 - July 2024",
+      "description": "Implemented Space Vector Pulse Width Modulation (SVPWM) on a TI C2000 Microcontroller for a three-phase inverter. Analyzed harmonic distortion (THD) and verified switching efficiency.",
+      "tags": ["TI C2000", "C Programming", "Inverter", "DSP"],
+      "images": []
+    }
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "title": "Head of Electric Powertrain",
+      "description": "Selected to lead the Electric Powertrain subsystem for SAE NITK Racing. Managing a team of juniors and overseeing the design of the HV accumulator and motor controller.",
+      "date": "March 2025",
+      "image": null
+    },
+    {
+      "id": 2,
+      "title": "Hackathon Winner - Smart Energy",
+      "description": "Secured 1st place in the National Smart Grid Hackathon for developing an AI-based load forecasting algorithm for microgrids.",
+      "date": "November 2024",
+      "image": null
+    },
+    {
+      "id": 3,
+      "title": "Published Research Paper",
+      "description": "Co-authored a paper on 'Efficiency Optimization in 9-Switch Converters' presented at the IEEE International Conference on Power Electronics.",
+      "date": "October 2024",
+      "image": null
+    }
+  ]
+}
