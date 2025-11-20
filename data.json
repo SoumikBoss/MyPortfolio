@@ -23,6 +23,14 @@
       "description": "Implemented Space Vector Pulse Width Modulation (SVPWM) on a TI C2000 Microcontroller for a three-phase inverter. Analyzed harmonic distortion (THD) and verified switching efficiency.",
       "tags": ["TI C2000", "C Programming", "Inverter", "DSP"],
       "images": []
+    },
+    {
+      "id": 4,
+      "title": "Soumiks Project",
+      "period": "Aug 2024 - Dec 2024",
+      "description": "Designed and simulated a complete powertrain system for a Formula Student electric vehicle. Optimized battery pack configuration and motor controller parameters using MATLAB/Simulink, achieving a 15% increase in estimated range.",
+      "tags": ["MATLAB", "Simulink", "EV", "Powertrain"],
+      "images": [] 
     }
   ],
   "achievements": [
